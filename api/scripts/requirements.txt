@@ -1,0 +1,8 @@
+selenium
+pandas
+boto3
+requests
+python-docx
+beautifulsoup4
+lxml
+python-dotenv

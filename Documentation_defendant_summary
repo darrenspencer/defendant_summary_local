@@ -1,0 +1,219 @@
+# Case Monitor EC2 Setup Documentation
+
+This documentation describes the full setup of the EC2-based automation system for Case Monitor's defendant scraping workflow. It covers:
+
+* Server config
+* VPN setup with Mullvad
+* Scheduled watchdog monitoring
+* Web scraping environment (Python + Selenium + Chrome)
+* Background job runner (PM2)
+
+---
+
+## 1. EC2 Server Overview
+
+* **Instance Type:** t3.small (2 vCPUs, 2GB RAM)
+* **AMI:** Amazon Linux 2023 (al2023-ami-2023.7.20250512.0)
+* **Region:** US East (N. Virginia)
+* **Access Method:** EC2 Instance Connect + PEM key via SCP
+
+---
+
+## 2. VPN Setup (Mullvad - McAllen, TX)
+
+### Location of WireGuard config:
+
+```
+/etc/wireguard/pia.conf
+```
+
+### Commands used:
+
+```bash
+sudo sed -i 's|AllowedIPs = .*|AllowedIPs = 168.166.59.0/24|' /etc/wireguard/pia.conf
+sudo wg-quick up pia
+```
+
+### VPN Verification:
+
+```bash
+curl -I https://www.courts.mo.gov/cnet/welcome.do
+# Look for HTTP/1.1 200 OK
+```
+
+---
+
+## 3. VPN Watchdog
+
+### Script locations:
+
+* `/usr/local/bin/connect_vpn.sh` – connects to a specific WireGuard config
+* `/usr/local/bin/vpn_watchdog.sh` – checks connectivity to courts.mo.gov, rotates VPN config if needed
+
+### List of working configs:
+
+```
+us-txc-wg-002.conf
+us-txc-wg-001.conf
+us-atl-wg-001.conf
+us-atl-wg-002.conf
+```
+
+### Current VPN in use:
+
+```
+/var/run/vpn_current
+```
+
+### Systemd Timer
+
+```
+/etc/systemd/system/court-monitor.timer
+/etc/systemd/system/court-monitor.service
+```
+
+### Enabled via:
+
+```bash
+sudo systemctl daemon-reexec
+sudo systemctl daemon-reload
+sudo systemctl enable --now court-monitor.timer
+```
+
+---
+
+## 4. Python Scraping Environment
+
+### Python Packages Installed:
+
+```bash
+pip3 install -r ~/api/scripts/requirements.txt
+```
+
+> Includes: selenium, pandas, boto3, requests, python-docx, beautifulsoup4, lxml
+
+### Chrome Setup:
+
+```bash
+sudo dnf install -y wget unzip ... [full list in logs]
+wget https://dl.google.com/linux/direct/google-chrome-stable_current_x86_64.rpm
+sudo dnf install -y ./google-chrome-stable_current_x86_64.rpm
+```
+
+### ChromeDriver Setup:
+
+```bash
+wget https://edgedl.me.gvt1.com/edgedl/chrome/chrome-for-testing/136.0.7103.113/linux64/chromedriver-linux64.zip
+unzip chromedriver-linux64.zip
+sudo mv chromedriver-linux64/chromedriver /usr/local/bin/
+sudo chmod +x /usr/local/bin/chromedriver
+```
+
+### Selenium Driver Config (within Python):
+
+```python
+user_data_dir = os.path.join(tempfile.gettempdir(), str(uuid.uuid4()))
+chrome_options.add_argument(f"--user-data-dir={user_data_dir}")
+service = ChromeService(executable_path="/usr/local/bin/chromedriver")
+driver = webdriver.Chrome(service=service, options=chrome_options)
+```
+
+---
+
+## 5. PM2 Script Runner
+
+### Installed via:
+
+```bash
+curl -fsSL https://rpm.nodesource.com/setup_20.x | sudo bash -
+sudo dnf install -y nodejs
+sudo npm install -g pm2
+```
+
+### ecosystem.config.js:
+
+```js
+module.exports = {
+  apps: [{
+    name: "defendant-scraper",
+    script: "scripts/06a_new_defendant_request.py",
+    interpreter: "python3",
+    autorestart: true,
+    watch: false,
+    max_memory_restart: "1G",
+    env: {
+      NODE_ENV: "production",
+      PYTHONUNBUFFERED: "1"
+    }
+  }]
+}
+```
+
+### Start + Persist:
+
+```bash
+cd ~/api
+pm2 start ecosystem.config.js
+pm2 startup
+pm2 save
+```
+
+### Logs:
+
+```bash
+pm2 logs defendant-scraper
+```
+
+---
+
+## 6. File Structure
+
+### Scripts:
+
+```
+~/api/scripts/06_defendant_summary.py
+~/api/scripts/06a_new_defendant_request.py
+... (and related helpers)
+```
+
+### Data:
+
+```
+~/api/data/06_defendant_summary_input.csv
+~/api/data/06_defendant_summary_output_docs/
+```
+
+### Config:
+
+```
+~/api/.env  (contains Brevo keys, DB credentials, etc.)
+```
+
+---
+
+## 7. Troubleshooting
+
+### VPN won’t connect:
+
+* Try a different `.conf` file using:
+
+  ```bash
+  sudo /usr/local/bin/connect_vpn.sh us-atl-wg-001.conf
+  ```
+* Check with:
+
+  ```bash
+  curl -I https://www.courts.mo.gov/cnet/welcome.do
+  ```
+
+### Selenium fails to launch:
+
+* Ensure `chromedriver` and `google-chrome` versions match
+* Clear `/tmp` folders if `--user-data-dir` errors appear
+
+### PM2 script not running:
+
+* Check `pm2 logs defendant-scraper`
+* Confirm path in `ecosystem.config.js` is correct
+
+---

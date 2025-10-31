@@ -1,0 +1,522 @@
+Code,OriginalCharge,ChargeDescription,drug,assault,sexual,dwi,weapon,property
+565.020,First degree murder.,murder in the first degree,0,1,0,0,0,0
+565.021,"Second degree murder, penalty.",murder in the second degree,0,1,0,0,0,0
+565.023,"Voluntary manslaughter, penalty under influence of sudden passion, ...",voluntary manslaughter,0,1,0,0,0,0
+565.024,"Involuntary manslaughter, first degree, penalty.",involuntary manslaughter in the first degree,0,1,0,0,0,0
+565.027,"Involuntary manslaughter, second degree, penalty.",involuntary manslaughter in the second degree,0,0,0,0,0,0
+565.050,"Assault, first degree, penalty.",assault in the first degree,0,1,0,0,0,0
+565.052,"Assault, second degree, penalty.",assault in the second degree,0,1,0,0,0,0
+565.054,Assault in the third degree.,assault in the third degree,0,1,0,0,0,0
+565.056,Assault in the fourth degree.,assault in the fourth degree,0,1,0,0,0,0
+565.072,"Domestic assault, first degree penalty.",domestic assault in the first degree,0,1,0,0,0,0
+565.073,"Domestic assault, second degree penalty.",domestic assault in the second degree,0,1,0,0,0,0
+565.074,"Domestic assault, third degree penalty.",domestic assault in the third degree,0,1,0,0,0,0
+565.076,"Domestic assault in the fourth degree, penalty.",domestic assault in the fourth degree,0,1,0,0,0,0
+565.090,"Harassment, first degree, penalty.",harassment in the first degree,0,0,0,0,0,0
+565.091,"Harassment, second degree, penalty.",harassment in the second degree,0,0,0,0,0,0
+565.110,"Kidnapping, first degree, penalty.",kidnapping in the first degree,0,0,0,0,0,0
+565.115,Child kidnapping penalty.,child kidnapping,0,0,0,0,0,0
+565.120,"Kidnapping, second degree, penalty.",kidnapping in the second degree,0,0,0,0,0,0
+565.130,"Kidnapping, third degree, penalty.",kidnapping in the third degree,0,0,0,0,0,0
+565.150,Interference with custody penalty.,interference with custody,0,0,0,0,0,0
+565.153,Parental kidnapping penalty.,parental kidnapping,0,0,0,0,0,0
+565.156,Child abduction penalty.,child abduction,0,0,0,0,0,0
+565.184,"Abuse of an elderly person, a person with disability, or a vulnerable person.",abuse of a vulnerable person,0,0,0,0,0,0
+565.188,Failure to report elder abuse or neglect penalty.,failure to report elder abuse or neglect,0,0,0,0,0,0
+565.189,Filing a false elder abuse or neglect report penalty.,filing a false elder abuse report,0,0,0,0,0,0
+565.218,Failure to report vulnerable person abuse or neglect penalty.,failure to report vulnerable person abuse,0,0,0,0,0,0
+565.222,Filing a false vulnerable person abuse report penalty.,filing a false vulnerable person abuse report,0,0,0,0,0,0
+565.225,"Stalking, first degree, penalty.",stalking in the first degree,0,0,0,0,0,0
+565.227,"Stalking, second degree, penalty.",stalking in the second degree,0,0,0,0,0,0
+565.240,"Unlawful posting of certain information over the internet, offense of ...",unlawful posting of information,0,0,0,0,0,0
+565.252,"Invasion of privacy, penalty.",invasion of privacy,0,0,0,0,0,0
+566.030,"Rape in the first degree, penalties suspended sentences not granted, when.",rape in the first degree,0,0,1,0,0,0
+566.031,"Rape in the second degree, penalties.",rape in the second degree,0,0,1,0,0,0
+566.032,"Statutory rape and attempt to commit, first degree, penalties.",statutory rape in the first degree,0,0,1,0,0,0
+566.034,"Statutory rape, second degree, penalty.",statutory rape in the second degree,0,0,1,0,0,0
+566.060,"Sodomy in the first degree, penalties suspended sentence not granted, when.",sodomy in the first degree,0,0,1,0,0,0
+566.061,"Sodomy in the second degree, penalty.",sodomy in the second degree,0,0,1,0,0,0
+566.062,"Statutory sodomy and attempt to commit, first degree, penalties.",statutory sodomy in the first degree,0,0,1,0,0,0
+566.064,"Statutory sodomy, second degree, penalty.",statutory sodomy in the second degree,0,0,1,0,0,0
+566.067,"Child molestation, first degree, penalties.",child molestation in the first degree,0,0,1,0,0,0
+566.068,"Child molestation, second degree, penalties.",child molestation in the second degree,0,0,1,0,0,0
+566.069,"Child molestation, third degree, penalty.",child molestation in the third degree,0,0,1,0,0,0
+566.071,"Child molestation, fourth degree, penalty.",child molestation in the fourth degree,0,0,1,0,0,0
+566.083,"Sexual misconduct involving a child, penalty applicability of section ...",sexual misconduct involving a child,0,0,1,0,0,0
+566.086,Sexual contact with a student.,sexual contact with a student,0,0,1,0,0,0
+566.093,"Sexual misconduct, first degree, penalties.",sexual misconduct in the first degree,0,0,1,0,0,0
+566.095,"Sexual misconduct, second degree, penalty.",sexual misconduct in the second degree,0,0,1,0,0,0
+566.100,"Sexual abuse in the first degree, penalties.",sexual abuse in the first degree,0,0,1,0,0,0
+566.101,"Sexual abuse, second degree, penalties.",sexual abuse in the second degree,0,0,1,0,0,0
+566.103,"Crime of promoting online sexual solicitation, violation, penalty.",promoting online sexual solicitation,0,0,1,0,0,0
+566.111,"Sex with an animal, penalties.",sex with an animal,0,0,1,0,0,0
+566.115,"Sexual conduct with a nursing facility resident or a vulnerable person, ...",sexual conduct with a nursing facility resident,0,0,1,0,0,0
+566.116,"Sexual conduct with a nursing facility resident or a vulnerable person, ...",sexual conduct with a nursing facility resident,0,0,1,0,0,0
+566.151,"Enticement of a child, penalties.",enticement of a child,0,0,1,0,0,0
+566.153,"Age misrepresentation with intent to solicit a minor, penalty.",age misrepresentation with intent to solicit a minor,0,0,1,0,0,0
+566.203,Abusing an individual through forced labor penalty.,forced labor abuse,0,0,0,0,0,0
+566.206,"Trafficking for the purpose of slavery, involuntary servitude, peonage, or ...",trafficking for slavery or involuntary servitude,0,0,0,0,0,0
+566.209,Trafficking for the purpose of sexual exploitation penalty.,trafficking for sexual exploitation,0,0,1,0,0,0
+566.210,"Sexual trafficking of a child, first degree, penalty.",sexual trafficking of a child in the first degree,0,0,1,0,0,0
+566.211,"Sexual trafficking of a child, second degree, penalty.",sexual trafficking of a child in the second degree,0,0,1,0,0,0
+566.215,"Contributing to human trafficking through the misuse of documentation, penalty.",human trafficking via misuse of documentation,0,0,0,0,0,0
+567.020,"Prostitution penalty no certification as an adult, when.",prostitution,0,0,0,0,0,0
+567.030,Patronizing prostitution penalty.,patronizing prostitution,0,0,0,0,0,0
+567.050,Promoting prostitution in the first degree penalties civil action for ... ,promoting prostitution in the first degree,0,0,0,0,0,0
+567.060,Promoting prostitution in the second degree penalty.,promoting prostitution in the second degree,0,0,0,0,0,0
+567.070,Promoting prostitution in the third degree penalty.,promoting prostitution in the third degree,0,0,0,0,0,0
+567.080,Prostitution houses deemed public nuisances.,prostitution house as public nuisance,0,0,0,0,0,0
+567.085,Promoting travel for prostitution penalty.,promoting travel for prostitution,0,0,0,0,0,0
+567.089,Offering travel for purpose of prostitution prohibited penalties.,offering travel for prostitution,0,0,0,0,0,0
+567.110,Persistent prostitution offender penalty.,persistent prostitution offender,0,0,0,0,0,0
+567.120,HIV testing for persons arrested for a prostitution-related offense.,HIV testing for prostitution-related offense,0,0,0,0,0,0
+568.010,Bigamy penalty.,bigamy,0,0,0,0,0,0
+568.020,Incest penalty.,incest,0,0,0,0,0,0
+568.030,"Abandonment of child in the first degree, penalty.",abandonment of a child in the first degree,0,0,0,0,0,0
+568.032,"Abandonment of a child, second degree penalty.",abandonment of a child in the second degree,0,0,0,0,0,0
+568.040,"Criminal nonsupport, penalty definitions payment of support as a condition...",criminal nonsupport,0,0,0,0,0,0
+568.045,"Endangering the welfare of a child in the first degree, penalties.",endangering the welfare of a child in the first degree,0,0,0,0,0,0
+568.050,"Endangering the welfare of a child in the second degree, penalties.",endangering the welfare of a child in the second degree,0,0,0,0,0,0
+568.060,"Abuse or neglect of a child, penalty.",child abuse or neglect,0,0,0,0,0,0
+568.065,"Genital mutilation of a female child, penalty affirmative defenses.",genital mutilation of a female child,0,0,0,0,0,0
+568.070,Unlawful transactions with a child.,unlawful transactions with a child,0,0,0,0,0,0
+568.175,"Trafficking in children, penalty.",trafficking in children,0,0,0,0,0,0
+569.040,Arson in the first degree penalty.,arson in the first degree,0,0,0,0,0,1
+569.050,Arson in the second degree penalty.,arson in the second degree,0,0,0,0,0,1
+569.053,Arson in the third degree penalty.,arson in the third degree,0,0,0,0,0,1
+569.055,Knowingly burning or exploding penalty.,knowingly burning or exploding,0,0,0,0,0,1
+569.060,Reckless burning or exploding penalty.,reckless burning or exploding,0,0,0,0,0,1
+569.065,Negligent burning or exploding penalty.,negligent burning or exploding,0,0,0,0,0,1
+569.075,Possessing a tool to break into a vending machine penalty.,possession of burglary tools,0,0,0,0,0,1
+569.080,Tampering in the first degree penalty.,tampering in the first degree,0,0,0,0,0,1
+569.086,Trespass on a critical infrastructure facility penalty.,trespass on critical infrastructure,0,0,0,0,0,1
+569.090,Tampering in the second degree penalties.,tampering in the second degree,0,0,0,0,0,1
+569.095,Tampering with computer data penalties.,tampering with computer data,0,0,0,0,0,1
+569.097,Tampering with computer equipment penalties.,tampering with computer equipment,0,0,0,0,0,1
+569.099,Tampering with computer users penalties.,tampering with computer users,0,0,0,0,0,1
+569.100,Property damage in the first degree penalties.,property damage in the first degree,0,0,0,0,0,1
+569.120,Property damage in the second degree penalty.,property damage in the second degree,0,0,0,0,0,1
+569.132,Prohibited acts involving crops penalties.,prohibited acts involving crops,0,0,0,0,0,1
+569.135,Unlawfully entering or defacing a cave or cavern penalty.,unlawful entry or defacing of a cave,0,0,0,0,0,1
+569.137,Polluting cave or subsurface waters penalty.,polluting a cave or subsurface waters,0,0,0,0,0,1
+569.140,Trespass in the first degree penalty.,trespass in the first degree,0,0,0,0,0,1
+569.150,Trespass in the second degree penalty.,trespass in the second degree,0,0,0,0,0,1
+569.155,"Trespass of a school bus, penalty schools to establish student behavior ...",trespass of a school bus,0,0,0,0,0,1
+569.160,Burglary in the first degree penalty.,burglary in the first degree,0,0,0,0,0,1
+569.170,Burglary in the second degree penalty.,burglary in the second degree,0,0,0,0,0,1
+569.180,Possession of burglar's tools penalty.,possession of burglary tools,0,0,0,0,0,1
+569.200,"Criminal mischief, offense of penalty.",criminal mischief,0,0,0,0,0,1
+571.013,"Ownership of firearms records, closed records violation, penalty.",closed records violation,0,0,0,0,0,0
+571.015,"Armed criminal action, offense of penalty.",armed criminal action,0,0,0,0,1,0
+571.030,"Unlawful use of weapons, offense of exceptions violation, penalties.",unlawful use of weapons,0,0,0,0,1,0
+571.031,"Blair's Law unlawful discharge of a firearm, offense of penalties.",unlawful discharge of a firearm,0,0,0,0,1,0
+571.037,"Open display of firearm permitted, when.",open display of a firearm,0,0,0,0,0,0
+571.045,"Defacing firearm, penalty.(8/28/1981)",defacing a firearm,0,0,0,0,1,0
+571.050,"Possession of defaced firearm, penalty.(8/28/1981)",possession of defaced firearm,0,0,0,0,1,0
+571.060,"Unlawful transfer of weapons, penalty.",unlawful transfer of weapons,0,0,0,0,1,0
+571.063,"Fraudulent purchase of a firearm, crime of definitions penalty exceptions.",fraudulent purchase of a firearm,0,0,0,0,1,0
+571.070,Possession of firearm unlawful for certain persons penalty exception.,possession of firearm by a prohibited person,0,0,0,0,1,0
+571.072,"Unlawful possession of an explosive weapon, offense of penalty.",unlawful possession of an explosive weapon,0,0,0,0,1,0
+571.085,"Purchase in another state by Missouri residents, permitted when.",out-of-state firearm purchase by Missouri residents,0,0,0,0,0,0
+571.087,"Purchase in Missouri by nonresident, permitted when.",firearm purchase in Missouri by nonresident,0,0,0,0,0,0
+571.107,"Permit does not authorize concealed firearms, where penalty for violation.",permit does not authorize concealed firearms,0,0,0,0,0,0
+571.114,"Denial of application, appeal procedures.",appeal for denial of firearm application,0,0,0,0,0,0
+571.121,"Duty to carry and display permit, penalty for violation director of ...",duty to carry and display firearm permit,0,0,0,0,0,0
+572.020,Gambling penalty.,gambling,0,0,0,0,0,0
+572.030,Promoting gambling in the first degree penalty.,promoting gambling in the first degree,0,0,0,0,0,0
+572.040,Promoting gambling in the second degree penalty.,promoting gambling in the second degree,0,0,0,0,0,0
+572.050,Possession of gambling records in the first degree penalty.,possession of gambling records in the first degree,0,0,0,0,0,0
+572.060,Possession of gambling records in the second degree penalty.,possession of gambling records in the second degree,0,0,0,0,0,0
+572.070,Possession of a gambling device penalty.,possession of a gambling device,0,0,0,0,0,0
+572.080,Lottery offenses no defense.,lottery offense,0,0,0,0,0,0
+572.090,"Gambling houses, public nuisances abatement.",gambling house as public nuisance,0,0,0,0,0,0
+572.125,"Antique slot machines exempt from section 572.120, when.",antique slot machine exemption,0,0,0,0,0,0
+573.020,Promoting obscenity in the first degree penalty.,promoting obscenity in the first degree,0,0,1,0,0,0
+573.023,Sexual exploitation of a minor penalties.,sexual exploitation of a minor,0,0,1,0,0,0
+573.024,"Enabling sexual exploitation of a minor, offense of penalty.",enabling sexual exploitation of a minor,0,0,1,0,0,0
+573.025,Promoting child pornography in the first degree penalties.,promoting child pornography in the first degree,0,0,1,0,0,0
+573.030,Promoting obscenity in the second degree penalties.,promoting obscenity in the second degree,0,0,1,0,0,0
+573.035,Promoting child pornography in the second degree penalties.,promoting child pornography in the second degree,0,0,1,0,0,0
+573.037,Possession of child pornography penalty.,possession of child pornography,0,0,1,0,0,0
+573.040,Furnishing pornographic materials to minors penalty.,furnishing pornographic materials to minors,0,0,1,0,0,0
+573.060,Public display of explicit sexual material penalties.,public display of explicit sexual material,0,0,1,0,0,0
+573.065,Coercing acceptance of obscene material penalty.,coercion to accept obscene material,0,0,1,0,0,0
+573.110,"Nonconsensual dissemination of private sexual images, offense of ...",nonconsensual dissemination of private sexual images,0,0,1,0,0,0
+573.112,Threatening the nonconsensual dissemination of private sexual images ...,threatening nonconsensual dissemination of private sexual images,0,0,1,0,0,0
+573.200,Child used in sexual performance penalties.,child involved in sexual performance,0,0,1,0,0,0
+573.205,Promoting sexual performance by a child penalties.,promoting sexual performance by a child,0,0,1,0,0,0
+573.206,"Patronizing a sexual performance of a child, offense of penalty.",patronizing sexual performance of a child,0,0,1,0,0,0
+573.215,Failure to report child pornography penalty.,failure to report child pornography,0,0,1,0,0,0
+573.537,"Violations, penalty public nuisance for repeated violations state ...",public nuisance for repeated violations ,0,0,0,0,0,0
+573.550,"Providing explicit sexual material to a student, offense of penalty ...",providing explicit sexual material to a student,0,0,1,0,0,0
+574.010,Peace disturbance penalty.,peace disturbance,0,0,0,0,0,0
+574.020,Private peace disturbance penalty.,private peace disturbance,0,0,0,0,0,0
+574.035,Disrupting a house of worship penalty.,disrupting a house of worship,0,0,0,0,0,0
+574.040,Unlawful assembly penalty.,unlawful assembly,0,0,0,0,0,0
+574.050,Rioting penalty.,rioting,0,0,0,0,0,0
+574.060,Refusal to disperse penalty.,refusal to disperse,0,0,0,0,0,0
+574.070,Promoting civil disorder in the first degree penalty.,promoting civil disorder in the first degree,0,0,0,0,0,0
+574.075,Drunkenness or drinking in certain places prohibited penalty.,drunkenness or drinking in prohibited places,0,0,0,0,0,0
+574.080,Causing catastrophe definitions penalty.,causing a catastrophe,0,0,0,0,0,0
+574.085,"Institutional vandalism, offense of violation, penalty.",institutional vandalism,0,0,0,0,0,1
+574.105,Money laundering penalty.,money laundering,0,0,0,0,0,0
+574.110,"Using a laser pointer, offense of violation, penalty.",using a laser pointer offensively,0,0,0,0,0,0
+574.115,"Making a terrorist threat, first degree penalty.",making a terrorist threat in the first degree,0,0,0,0,0,0
+574.120,"Making a terrorist threat, second degree penalty.",making a terrorist threat in the second degree,0,0,0,0,0,0
+574.125,"Making a terrorist threat, third degree penalty.",making a terrorist threat in the third degree,0,0,0,0,0,0
+574.130,Agroterrorism penalty defenses.,agroterrorism,0,0,0,0,0,0
+574.140,Cross burning penalties.,cross burning,0,0,0,0,0,0
+574.160,"Unlawful funeral protest, offense of definitions violation, penalty.",unlawful funeral protest,0,0,0,0,0,0
+574.200,"Interference with medical assistance, offense of, penalty definition of ...",interference with medical assistance,0,0,0,0,0,0
+574.203,"Interference with a health care facility, offense of workplace violence, ...",interference with a healthcare facility,0,0,0,0,0,0
+574.204,"Interference with an ambulance service, offense of violation, penalty ...",interference with an ambulance service,0,0,0,0,0,0
+575.020,Concealing an offense penalties.,concealing an offense,0,0,0,0,0,0
+575.030,Hindering prosecution penalties.,hindering prosecution,0,0,0,0,0,0
+575.040,Perjury penalties.,perjury,0,0,0,0,0,0
+575.050,False affidavit penalties.,false affidavit,0,0,0,0,0,0
+575.060,False declarations penalty.,false declarations,0,0,0,0,0,0
+575.080,False reports penalty.,false reports,0,0,0,0,0,0
+575.090,False bomb report penalty.,false bomb report,0,0,0,0,0,0
+575.095,Tampering with a judicial officer penalty.,tampering with a judicial officer,0,0,0,0,0,0
+575.100,Tampering with physical evidence penalties.,tampering with physical evidence,0,0,0,0,0,0
+575.110,Tampering with a public record penalty.,tampering with a public record,0,0,0,0,0,0
+575.120,False impersonation penalties.,false impersonation,0,0,0,0,0,0
+575.130,Simulating legal process penalty.,simulating legal process,0,0,0,0,0,0
+575.133,Filing a nonconsensual common law lien penalty.,filing a nonconsensual common law lien,0,0,0,0,0,0
+575.145,"Signal or direction of law enforcement or firefighter, duty to stop, motor ...",failure to follow law enforcement signals,0,0,0,0,0,0
+575.150,Resisting or interfering with arrest penalties.,resisting or interfering with arrest,0,0,0,0,0,0
+575.151,Valentine's Law aggravated fleeing a stop or detention of a motor ...,aggravated fleeing (Valentine's Law),0,0,0,0,0,0
+575.153,Disarming a peace officer or correctional officer penalty.,disarming a peace officer,0,0,0,0,0,0
+575.155,"Endangering a corrections employee, offense of definitions violation ...",endangering a corrections employee,0,0,0,0,0,0
+575.157,"Endangering a mental health employee, visitor, or another offender, offense ...",endangering a mental health employee or visitor,0,0,0,0,0,0
+575.159,Aiding a sexual offender applicability of section penalty.,aiding a sexual offender,0,0,1,0,0,0
+575.160,Interference with legal process penalty.,interfering with legal process,0,0,0,0,0,0
+575.170,Refusing to make an employee available for service of process penalty.,refusing to make employee available for process,0,0,0,0,0,0
+575.180,"Failure to execute an arrest warrant, offense of violation, penalties ...",failure to execute an arrest warrant,0,0,0,0,0,0
+575.190,Refusal to identify as a witness penalty.,refusal to identify as a witness,0,0,0,0,0,0
+575.195,"Escape from commitment, detention, or conditional release penalty.",escape from commitment,0,0,0,0,0,0
+575.200,Escape or attempted escape from custody penalty.,escape or attempted escape from custody,0,0,0,0,0,0
+575.205,"Tampering with electronic monitoring equipment, offense of violation, penalty.",tampering with electronic monitoring equipment,0,0,0,0,0,0
+575.206,"Violating a condition of lifetime supervision, offense of violation, penalty.",violating lifetime supervision conditions,0,0,0,0,0,0
+575.210,Escape or attempted escape from confinement penalties.,escape or attempted escape from confinement,0,0,0,0,0,0
+575.220,Failure to return to confinement penalties.,failure to return to confinement,0,0,0,0,0,0
+575.230,Aiding escape of a prisoner penalties.,aiding escape of a prisoner,0,0,0,0,0,0
+575.240,Permitting escape penalties.,permitting escape,0,0,0,0,0,0
+575.250,Disturbing a judicial proceeding penalty.,disturbing a judicial proceeding,0,0,0,0,0,0
+575.260,Tampering with a judicial proceeding penalty.,tampering with a judicial proceeding,0,0,0,0,0,0
+575.270,Tampering with a witness or victim penalties.,tampering with a witness or victim,0,0,0,0,0,0
+575.280,Acceding to corruption penalties.,acceding to corruption,0,0,0,0,0,0
+575.290,Improper communication penalty.,improper communication,0,0,0,0,0,0
+575.300,Misconduct by a juror penalty.,misconduct by a juror,0,0,0,0,0,0
+575.310,Misconduct in selecting or summoning a juror penalty.,misconduct in juror selection or summoning,0,0,0,0,0,0
+575.320,Misconduct in administration of justice penalty.,misconduct in the administration of justice,0,0,0,0,0,0
+575.353,Max's Law assault on a police animal penalties.,assault on a police animal (Max's Law),0,0,0,0,0,0
+576.010,Bribery of a public servant penalty.,bribery of a public servant,0,0,0,0,0,0
+576.020,Public servant acceding to corruption penalty.,public servant acceding to corruption,0,0,0,0,0,0
+576.030,Obstructing government operations penalty.,obstructing government operations,0,0,0,0,0,0
+576.040,Official misconduct penalty.,official misconduct,0,0,0,0,0,0
+576.050,Misuse of official information penalty.,misuse of official information,0,0,0,0,0,0
+576.060,Failure to give a tax list penalty.,failure to give a tax list,0,0,0,0,0,0
+576.070,Treason penalty.,treason,0,0,0,0,0,0
+576.080,Supporting terrorism definition of material support penalty.,supporting terrorism,0,0,0,0,0,0
+577.010,Driving while intoxicated sentencing restrictions.,driving while intoxicated,0,0,0,1,0,0
+577.012,Driving with excessive blood alcohol content sentencing restrictions.,driving with excessive blood alcohol content,0,0,0,1,0,0
+577.013,Boating while intoxicated sentencing restrictions.,boating while intoxicated,0,0,0,1,0,0
+577.014,Boating with excessive blood alcohol content penalties sentencing ...,boating with excessive blood alcohol content,0,0,0,1,0,0
+577.015,Operating an aircraft while intoxicated penalties.,operating an aircraft while intoxicated,0,0,0,1,0,0
+577.016,Operating an aircraft with excessive blood alcohol content penalties.,operating an aircraft with excessive blood alcohol content,0,0,0,1,0,0
+577.017,Consumption of alcoholic beverages while driving penalty.,consumption of alcoholic beverages while driving,0,0,0,1,0,0
+577.024,Unlawful use of water skis and surfboards penalty.,unlawful use of water skis and surfboards,0,0,0,0,0,0
+577.025,Negligent operation of a vessel penalty.,negligent operation of a vessel,0,0,0,0,0,0
+577.060,Leaving the scene of an accident penalties.,leaving the scene of an accident,0,0,0,0,0,0
+577.068,Failure to report a shooting penalties.,failure to report a shooting,0,0,0,0,0,0
+577.070,Littering penalties.,littering,0,0,0,0,0,0
+577.073,Damaging state park property penalties.,damaging state park property,0,0,0,0,0,0
+577.075,"Anhydrous ammonia, unlawful release penalty.",unlawful release of anhydrous ammonia,0,0,0,0,0,0
+577.076,Unlawful disposition of a dead animal penalty.,unlawful disposition of a dead animal,0,0,0,0,0,0
+577.078,Water contamination penalty.,water contamination,0,0,0,0,0,0
+577.100,Abandonment of airtight or semi-airtight containers penalty.,abandonment of airtight container,0,0,0,0,0,0
+577.150,Tampering with a water supply penalty.,tampering with a water supply,0,0,0,0,0,1
+577.155,Construction or use of a waste disposal well definitions penalty.,construction of an unlawful waste disposal well,0,0,0,0,0,0
+577.161,Prohibiting the use of a life jacket definitions penalty.,prohibiting the use of a life jacket,0,0,0,0,0,0
+577.599,Failure to comply with ignition interlock device requirements penalty.,failure to comply with ignition interlock requirements,0,0,0,0,0,0
+577.605,Failure to notify another of ignition interlock requirements penalty.,failure to notify of ignition interlock requirements,0,0,0,0,0,0
+577.612,Tampering with or circumventing the operation of an interlock device penalty.,tampering with ignition interlock device,0,0,0,0,0,1
+577.675,Transportation of an illegal alien penalty.,transporting an illegal alien,0,0,0,0,0,0
+577.685,"Illegal reentry, offense of, penalty.",illegal reentry,0,0,0,0,0,0
+577.703,"Bus hijacking, penalty assault with intent to commit bus hijacking ...",bus hijacking,0,2,0,0,0,0
+577.706,Planting a bomb or explosive in or near a bus or terminal penalties.,planting a bomb near a bus or terminal,0,0,0,0,0,0
+577.718,Removal of baggage or cargo without owner's permission penalty.,removal of baggage without permission,0,0,0,0,0,0
+577.800,"Unlawful use of unmanned aircraft over open-air facility, offense of ...",unlawful use of unmanned aircraft over a facility,0,0,0,0,0,0
+578.009,Animal neglect penalties.,animal neglect,0,0,0,0,0,0
+578.011,"Animal trespass, penalty.(10/11/2013)",animal trespass,0,0,0,0,0,0
+578.012,Animal abuse penalties.,animal abuse,0,0,0,0,0,0
+578.023,Keeping a dangerous wild animal penalty.,keeping a dangerous wild animal,0,0,0,0,0,0
+578.024,Keeping a dangerous dog penalties.,keeping a dangerous dog,0,0,0,0,0,0
+578.025,Dogfighting penalty.,dogfighting,0,0,0,0,0,0
+578.026,Spectating dog fighting penalty.,spectating dog fighting,0,0,0,0,0,0
+578.027,Causing a dog to pursue a live animal propelled by a device penalty.,causing a dog to pursue an animal by device,0,0,0,0,0,0
+578.029,Knowingly releasing an animal penalty.,knowingly releasing an animal,0,0,0,0,0,0
+578.050,Bullbaiting and cockfighting penalty.,bullbaiting or cockfighting,0,0,0,0,0,0
+578.095,Desecration of flags penalty.,desecration of flags,0,0,0,0,0,0
+578.100,"Selling goods on Sunday, penalty certain counties may be exempted from ...",selling goods on Sunday,0,0,0,0,0,0
+578.151,"Interference with lawful hunting, fishing or trapping in the first degree ...",interference with hunting or fishing in the first degree,0,0,0,0,0,0
+578.152,"Interference with lawful hunting, fishing or trapping in the second degree ...",interference with hunting or fishing in the second degree,0,0,0,0,0,0
+578.156,"Interference with the transportation of livestock, offense of penalties.",interference with livestock transportation,0,0,0,0,0,0
+578.173,Baiting or fighting animals penalty.,baiting or fighting animals,0,0,0,0,0,0
+578.176,Bear wrestling penalty.,bear wrestling,0,0,0,0,0,0
+578.350,"Medical deception penalty immunity, when.",medical deception,0,0,0,0,0,0
+578.365,Hazing consent not a defense penalties.,hazing,0,0,0,0,0,0
+578.398,"Sports bribery, first degree, penalty.",sports bribery in the first degree,0,0,0,0,0,0
+578.399,"Sports bribery, second degree, penalty.",sports bribery in the second degree,0,0,0,0,0,0
+578.423,"Participating knowingly in criminal street gang activities, penalty.",criminal street gang participation,0,0,0,0,0,0
+578.425,Felony committed to promote or assist criminal conduct by gang members ...,felony to assist gang-related crime,0,0,0,0,0,0
+578.520,"Unlawful fishing, hunting, or trapping on private land affirmative ...",unlawful hunting on private land,0,0,0,0,0,0
+578.525,Unlawful retrieval of large or small game affirmative defense penalty.,unlawful retrieval of game,0,0,0,0,0,0
+578.602,"Prohibited acts purpose of act permit required, procedure.",prohibited acts requiring a permit,0,0,0,0,0,0
+578.604,Identification number on animal required.,animal identification number requirement,0,0,0,0,0,0
+578.606,"USDA regulations and standards, compliance with required death of animal, ...",compliance with USDA animal regulations,0,0,0,0,0,0
+578.608,"Animal may be killed, when, by whom immunity from liability, when ...",authorized euthanasia of animal with liability immunity,0,0,0,0,0,0
+578.610,"Death or injury of a human by animal, liability of owner liability ...",owner liability for animal-caused injury or death,0,0,0,0,0,0
+578.612,Permit for transport of animal required.,permit required for animal transport,0,0,0,0,0,0
+578.614,"Violations, penalty exceptions.",violations and penalties,0,0,0,0,0,0
+578.616,"Civil forfeiture, when.",civil forfeiture,0,0,0,0,0,0
+578.618,"Local laws, more restrictive permitted.",local laws allowed to be more restrictive,0,0,0,0,0,0
+578.620,Inapplicability of act.,inapplicability of certain provisions,0,0,0,0,0,0
+578.622,Additional exemptions,additional exemptions,0,0,0,0,0,0
+578.624,"Large carnivore fund created, use of moneys.",large carnivore fund,0,0,0,0,0,0
+578.625,Unavailability of use of certain moneys,restricted use of funds,0,0,0,0,0,0
+578.700,"Notaries and notarial acts prohibited acts violations, penalties.",notarial prohibited acts and penalties,0,0,0,0,0,0
+579.015,Possession or control of a controlled substance penalty.,possession of a controlled substance,1,0,0,0,0,0
+579.020,Delivery of a controlled substance penalties.,delivery of a controlled substance,1,0,0,0,0,0
+579.021,"Delivery of a controlled substance causing serious physical injury, offense ...",delivery of controlled substance causing serious physical injury,1,0,0,0,0,0
+579.022,"Delivery of a controlled substance causing death, offense of penalty ...",delivery of controlled substance causing death,1,0,0,0,0,0
+579.030,Distribution of controlled substance in a protected location penalty.,distribution of controlled substance in protected location,1,0,0,0,0,0
+579.040,"Unlawful distribution, delivery, or sale of drug paraphernalia penalties.","unlawful distribution, delivery, or sale of drug paraphernalia",1,0,0,0,0,0
+579.041,"Drug masking product, unlawful distribution, delivery, or sale of penalty.","unlawful distribution, delivery, or sale of drug masking product",1,0,0,0,0,0
+579.045,Fraudulently attempting to obtain a controlled substance penalty.,fraudulent attempt to obtain controlled substance,1,0,0,0,0,0
+579.050,Manufacture of an imitation controlled substance penalty.,manufacture of imitation controlled substance,1,0,0,0,0,0
+579.055,Manufacture of a controlled substance penalties.,manufacture of controlled substance,1,0,0,0,0,0
+579.060,"Unlawful sale, distribution, or purchase of over-the-counter ...",unlawful sale or purchase of restricted OTC substances,1,0,0,0,0,0
+579.065,"Trafficking drugs, first degree penalty.",drug trafficking in the first degree,1,0,0,0,0,0
+579.068,"Trafficking drugs, second degree penalty.",drug trafficking in the second degree,1,0,0,0,0,0
+579.070,Creating a danger penalty.,creating a danger,0,0,0,0,0,0
+579.072,Furnishing materials for production of a controlled substance penalty.,furnishing materials for drug production,0,0,0,0,0,0
+579.074,Unlawful possession of drug paraphernalia penalty.,unlawful possession of drug paraphernalia,1,0,0,0,0,0
+579.076,Unlawful manufacture of drug paraphernalia penalties.,unlawful manufacture of drug paraphernalia,0,0,0,0,0,0
+579.078,Possession of an imitation controlled substance penalty.,possession of imitation controlled substance,1,0,0,0,0,0
+579.080,Delivery of an imitation controlled substance penalty.,delivery of imitation controlled substance,1,0,0,0,0,0
+579.082,Marketing of ephedrine or pseudoephedrine penalty.,marketing of ephedrine or pseudoephedrine,1,0,0,0,0,0
+579.084,Distribution of controlled substance in violation of registration ...,distribution of controlled substance in violation of registration,1,0,0,0,0,0
+579.086,Unlawful delivery of a controlled substance by manufacturer or distributor ...,unlawful delivery of controlled substance by manufacturer,1,0,0,0,0,0
+579.088,"Fentanyl, devices to detect the presence of permitted.",devices for fentanyl detection permitted,0,0,0,0,0,0
+579.090,Tampering with a prescription or a drug prescription order penalty.,tampering with a prescription,1,0,0,0,0,0
+579.095,Possession of anhydrous ammonia penalty.,possession of anhydrous ammonia,0,0,0,0,0,0
+579.097,Inhalation or inducing others to inhale solvent fumes to cause certain ...,inhalation of solvent fumes to induce symptoms,0,0,0,0,0,0
+579.099,"Inducing, or possession with intent to induce, symptoms by use of certain ...",possession with intent to induce symptoms,0,0,0,0,0,0
+579.101,"Possession or purchase of solvents to aid others in violations, prohibited ...",possession or purchase of solvents to aid violations,0,0,0,0,0,0
+579.103,"Selling or transferring solvents to cause certain symptoms, penalty ...",selling solvents to induce symptoms,0,0,0,0,0,0
+579.105,"Keeping or maintaining a public nuisance violation, penalty.",maintaining a public nuisance,0,0,0,0,0,0
+579.107,"Lawful possession, when burden of proof of any exception or exemption ...",burden of proof for lawful possession,0,0,0,0,0,0
+579.110,Possession of methamphetamine precursors penalty.,possession of methamphetamine precursors,0,0,0,0,0,0
+579.115,Copy of suspicious transaction report for certain drugs to be submitted to ...,submission of suspicious transaction report,0,0,0,0,0,0
+579.150,Distribution of prescription medication on school property exceptions ...,distribution of prescription medication on school property,1,0,0,0,0,0
+579.155,Possession of prescription medication on school property exceptions penalty.,possession of prescription medication on school property,1,0,0,0,0,0
+579.170,"Prior and persistent drug offenders, definitions, sentencing.",sentencing for prior drug offenders,1,0,0,0,0,0
+579.175,"Arrest without warrant, when.",arrest without warrant,1,0,0,0,0,0
+579.180,Burden of proof of any exception or exemption upon defendant.,defendant's burden of proof for exceptions,0,0,0,0,0,0
+579.185,"Authorized state, county or municipal officers, good faith immunity from ...",good faith immunity for law enforcement officers,0,0,0,0,0,0
+570.020,Determination of value.,determination of value,0,0,0,0,0,0
+570.023,Robbery in the first degree penalty.,robbery in the first degree,0,0,0,0,0,1
+570.025,Robbery in the second degree penalty.,robbery in the second degree,0,0,0,0,0,1
+570.027,"Vehicle hijacking, offense of penalties.",vehicle hijacking,0,1,0,0,0,0
+570.030,Stealing penalties.,stealing,0,0,0,0,0,1
+570.039,"Cable television services, appropriation of not stealing, when.",appropriation of cable services,0,0,0,0,0,1
+570.053,Feigned blindness penalty.,feigned blindness,0,0,0,0,0,1
+570.057,"Stealing leased or rented property evidence of intent to violate, when ...",stealing leased property,0,0,0,0,0,1
+570.060,Lost property.,lost property,0,0,0,0,0,0
+570.070,Claim of right.,claim of right,0,0,0,0,0,0
+570.085,Alteration or removal of item numbers with intent to deprive lawful owner ...,alteration or removal of item numbers,0,0,0,0,0,1
+570.090,Forgery penalty.,forgery,0,0,0,0,0,1
+570.095,"Filing false documents, offense of, elements penalty, enhancement ...",filing false documents,0,0,0,0,0,1
+570.100,Possession of a forging instrumentality penalty.,possession of forging tools,0,0,0,0,0,1
+570.103,"Crime of counterfeiting, definitions penalty.",counterfeiting,0,0,0,0,0,1
+570.105,Seizure and forfeiture of counterfeit property.(8/28/1998),seizure of counterfeit property,0,0,0,0,0,1
+570.110,Issuing a false instrument or certificate penalty.,issuing a false instrument,0,0,0,0,0,1
+570.120,"Crime of passing bad checks, penalty actual notice given, when ...",passing bad checks,0,0,0,0,0,1
+570.125,Fraudulently stopping payment on an instrument penalties.,fraudulent stop payment,0,0,0,0,0,1
+570.130,Fraudulent use of a credit device or debit device penalty.,fraudulent use of credit or debit device,0,0,0,0,0,1
+570.135,Fraudulent procurement of a credit or debit card penalty limitation of ...,fraudulent credit card procurement,0,0,0,0,0,1
+570.140,Deceptive business practice penalty.,deceptive business practice,0,0,0,0,0,1
+570.145,Financial exploitation of the elderly person or person with a disability ...,financial exploitation of elderly or disabled,0,0,0,0,0,1
+570.150,Commercial bribery penalty.,commercial bribery,0,0,0,0,0,1
+570.180,Defrauding secured creditors penalty.,defrauding secured creditors,0,0,0,0,0,1
+570.210,"Library theft, guilty of stealing.",library theft,0,0,0,0,0,1
+570.217,Misapplication of funds of a financial institution penalties.,misapplication of financial institution funds,0,0,0,0,0,1
+570.219,False entries in the records of a financial institution with intent to ...,false entries in financial institution records,0,0,0,0,0,1
+570.220,Check kiting collected funds defined penalty.,check kiting,0,0,0,0,0,1
+570.223,Identity theft penalty restitution other civil remedies available ...,identity theft,0,0,0,0,0,1
+570.224,"Trafficking in stolen identities possession of documents, exemptions ...",trafficking in stolen identities,0,0,0,0,0,1
+570.225,Misappropriation of intellectual property penalty definitions.,misappropriation of intellectual property,0,0,0,0,0,0
+570.300,Facilitating the theft of cable television service penalty.,facilitating cable theft,0,0,0,0,0,1
+570.302,Operating an audiovisual recording device in a motion picture theater ...,unauthorized recording in theater,0,0,0,0,0,1
+570.310,Mortgage fraud penalty venue.,mortgage fraud,0,0,0,0,0,1
+570.350,"Misuse of military medals, penalty misrepresentation of awarding of ...",misuse of military medals,0,0,0,0,0,1
+570.375,"Fraud or deception in obtaining an instruction permit, driver's license ...",fraud in obtaining driver's license,0,0,0,0,0,1
+570.380,Mass manufacture or possession of five or more fake IDs penalty.,mass manufacture of fake IDs,0,0,0,0,0,1
+570.400,Unlawful receipt of public assistance benefits or EBT cards penalties.,unlawful receipt of public assistance,0,0,0,0,0,1
+570.402,Conversion of public assistance benefits or EBT cards penalties.,conversion of public assistance benefits,0,0,0,0,0,1
+570.404,Unlawful transfer of public assistance benefits or EBT cards penalties.,unlawful transfer of public assistance benefits,0,0,0,0,0,1
+570.406,"Single criminal episode, when.",single criminal episode,0,0,0,0,0,0
+570.408,Perjury for the purpose of obtaining public assistance penalty.,perjury for public assistance,0,0,0,0,0,1
+301.390,Possession and sale of vehicles and equipment with altered identification ...,possession and sale of vehicles with altered identification,0,0,0,0,0,1
+301.400,Removal or defacing manufacturer's numbers — penalty.,removal or defacing of manufacturer's numbers,0,0,0,0,0,1
+301.401,Special mobile equipment and tires,defacing serial numbers on special mobile equipment,0,0,0,0,0,1
+301.198,Submitting false information about transfer of a vehicle,submitting false information on vehicle transfer,0,0,0,0,0,1
+301.150,Sale of vehicle,failure to follow vehicle sale procedure,0,0,0,0,0,0
+301.050,Registration fees — penalty for delinquency.,delinquent registration fees,0,0,0,0,0,0
+301.559,Licenses required for dealer,license required for dealer or manufacturer,0,0,0,0,0,0
+301.620,Duties of parties upon creation of lien or encumbrance,failure to notify of lien or encumbrance,0,0,0,0,0,0
+302.015,License classification system,establishment of license classification system,0,0,0,0,0,0
+302.020,Operation of motor vehicle without proper license prohibited,operation without proper license,0,0,0,0,0,0
+302.025,Driver training programs,driver training on traffic stops,0,0,0,0,0,0
+302.026,Motorcycle operators twenty-six years of age or older,motorcycle operation without protective equipment,0,0,0,0,0,0
+302.051,Government-owned vehicles,operation of government-owned vehicles,0,0,0,0,0,0
+302.060,License not to be issued to whom,restrictions on license issuance,0,0,0,0,0,0
+302.067,Lawful presence or citizenship,proof of lawful presence or citizenship,0,0,0,0,0,0
+302.120,Applications for license,license application requirements,0,0,0,0,0,0
+302.130,Issuance of temporary instruction permit,temporary instruction permit issuance,0,0,0,0,0,0
+302.134,Motorcycle safety education program,motorcycle safety education program,0,0,0,0,0,0
+302.137,Motorcycle safety trust fund established,motorcycle safety trust fund,0,0,0,0,0,0
+302.140,Instruction permit,instruction permit fee,0,0,0,0,0,0
+302.150,Driving privilege of nonresident subject to suspension,nonresident driving privileges subject to suspension,0,0,0,0,0,0
+302.160,Assessment of points and suspension or revocation of license,point assessment and license suspension,0,0,0,0,0,0
+302.170,Federal REAL ID Act,compliance with REAL ID Act,0,0,0,0,0,0
+302.171,Application for license — form — content — educational materials to be ...,license application content and requirements,0,0,0,0,0,0
+302.172,Exchange of drivers' licenses,reciprocal driver license exchange,0,0,0,0,0,0
+302.173,Driver's examination required,driver's examination requirements,0,0,0,0,0,0
+302.175,Vision requirements — examination — license may be issued with conditions,vision requirements for licensing,0,0,0,0,0,0
+302.176,First-time licenses,first-time license information requirements,0,0,0,0,0,0
+302.180,Photo identification for election purpose,photo ID for election purposes,0,0,0,0,0,0
+302.181,Form of license — information shown — digital image required,license format and digital image requirement,0,0,0,0,0,0
+302.184,Boater identification card,boater identification card requirements,0,0,0,0,0,0
+302.185,Duplicate license,REAL ID duplicate license requirements,0,0,0,0,0,0
+302.187,Municipalities and counties to pay replacement costs of driver's license,replacement costs for license in specific cases,0,0,0,0,0,0
+302.188,Veteran designation on driver's licensed or ID card,veteran designation on ID card,0,0,0,0,0,0
+302.190,Duration of suspension of license — new license,license suspension duration,0,0,0,0,0,0
+302.228,Fees,deposit of fees,0,0,0,0,0,0
+302.230,Penalty for false statement or affidavit.,false statement or affidavit,0,0,0,0,0,0
+302.233,Fraud in obtaining a license or permit,fraud in obtaining license or permit,0,0,0,0,0,0
+302.272,School bus endorsement,school bus endorsement requirements,0,0,0,0,0,0
+302.274,Central depository concerning certain bus drivers,central depository for bus driver records,0,0,0,0,0,0
+302.302,Point system — assessment for violation — assessment of points stayed,point system and assessment,0,0,0,0,0,0
+302.312,Department of revenue and department of health and senior services,DOR and DHSS collaboration,0,0,0,0,0,0
+302.321,Driving while license or driving privilege is cancelled,driving with canceled or suspended license,0,0,0,0,0,0
+302.345,Diversion program participation prohibited,prohibition on diversion program participation,0,0,0,0,0,0
+302.400,Suspension or revocation of driving privileges,suspension of driving privileges for under 21,0,0,0,0,0,0
+302.405,Revocation of driving privileges,revocation of driving privileges for over 21,0,0,0,0,0,0
+302.410,Director of revenue to suspend or revoke license,license revocation and hardship driving privileges,0,0,0,0,0,0
+302.415,Failure to surrender licenses,failure to surrender licenses,0,0,0,0,0,0
+302.420,License reinstatement,license reinstatement after substance abuse program,0,0,0,0,0,0
+302.425,Completion of substance abuse traffic offender program,substance abuse program for underage offenders,0,0,0,0,0,0
+302.441,Employment exemption variance,employment exemption for ignition interlock,0,0,0,0,0,0
+302.454,Use of device shall be required,mandatory ignition interlock use,0,0,0,0,0,0
+302.458,Commission to certify devices,certification of ignition interlock devices,0,0,0,0,0,0
+302.510,Arresting officer,duties of arresting officer,0,0,0,0,0,0
+302.515,Notice of suspension or revocation by department — deemed received,notice of license suspension by DOR,0,0,0,0,0,0
+302.520,Arresting officer to serve notice of suspension or revocation,officer notice service for suspension,0,0,0,0,0,0
+302.536,Department to pay court costs and attorney fees,DOR responsibility for court costs,0,0,0,0,0,0
+302.545,Expungement of records,expungement of records,0,0,0,0,0,0
+302.592,Missouri uniform law enforcement system records,law enforcement system records,0,0,0,0,0,0
+302.705,Commercial motor vehicle operator,commercial motor vehicle operator requirements,0,0,0,0,0,0
+302.723,Deaf and hard of hearing,accommodations for deaf/hearing impaired in CDL,0,0,0,0,0,0
+302.725,Driving without commercial driver's license,driving without a CDL,0,0,0,0,0,0
+302.730,Nonresident may operate commercial motor vehicles,nonresident commercial vehicle operation,0,0,0,0,0,0
+302.768,Compliance with federal law,federal law compliance certification,0,0,0,0,0,0
+302.775,Provisions of law not applicable,exceptions to law applicability,0,0,0,0,0,0
+303.024,Insurance identification cards issued by insurer,insurance identification card requirements,0,0,0,0,0,0
+303.025,Duty to maintain financial responsibility,duty to maintain financial responsibility,0,0,0,0,0,0
+303.026,Director to notify owners who register vehicles,notification of vehicle registration requirements,0,0,0,0,0,0
+303.070,Operator not subject to security and suspension provisions,security and suspension exemptions,0,0,0,0,0,0
+303.080,Where operator has no license or is nonresident,procedures for unlicensed or nonresident operators,0,0,0,0,0,0
+303.110,Suspension not lifted or license renewed,suspension or renewal restrictions,0,0,0,0,0,0
+303.120,Judgments deemed satisfied,satisfaction of judgments conditions,0,0,0,0,0,0
+303.130,License continued on order allowing installment payment of judgment,installment payment continuation of license,0,0,0,0,0,0
+303.140,License suspension lifted,conditions for lifting license suspension,0,0,0,0,0,0
+303.160,Proof of financial responsibility,proof of financial responsibility procedures,0,0,0,0,0,0
+303.180,Proof of responsibility by nonresident by insurance certificate,nonresident proof of responsibility by insurance,0,0,0,0,0,0
+303.190,Motor vehicle liability policy,contents of motor vehicle liability policy,0,0,0,0,0,0
+303.220,Certificate of self-insurance — cancelled,self-insurance certificate cancellation,0,0,0,0,0,0
+303.270,Director may require different proof,requirement for different financial responsibility proof,0,0,0,0,0,0
+303.280,Release of proof and waiver of proof,conditions for release and waiver of proof,0,0,0,0,0,0
+303.310,Report and decision to be no evidence of negligence — may be evidence,report usage as evidence conditions,0,0,0,0,0,0
+303.315,Copies of suspension orders,suspension orders as evidence,0,0,0,0,0,0
+303.330,License and registration returned to director,return of license and registration conditions,0,0,0,0,0,0
+303.370,Offenses,penalties for offenses,0,0,0,0,0,0
+303.422,Fund created,compliance incentive program fund usage,0,0,0,0,0,0
+303.430,Verification of financial responsibility,web-based financial responsibility verification,0,0,0,0,0,0
+304.009,Speed limit — violation,speed limit violation penalty,0,0,0,0,0,0
+304.015,Drive on right of highway — traffic lanes — signs — violations,driving on the right side regulations,0,0,0,0,0,0
+304.016,Passing regulations — violations,passing regulations and penalties,0,0,0,0,0,0
+304.017,Distance at which vehicle must follow,following distance regulation,0,0,0,0,0,0
+304.023,Passing stopped streetcars,passing stopped streetcars,0,0,0,0,0,0
+304.024,Crosswalks and parking regulations established — signs — violation,crosswalk and parking regulations,0,0,0,0,0,0
+304.029,Operation of low-speed vehicles on highway,operation of low-speed vehicles on highways,0,0,0,0,0,0
+304.032,Utility vehicles,prohibition of utility vehicles on highways and waterways,0,0,0,0,0,0
+304.040,Failure to stop,failure to stop,0,0,0,0,0,0
+304.044,Buses and trucks not to follow within three hundred feet — penalty.,buses and trucks not to follow within three hundred feet,0,0,0,0,0,0
+304.060,School buses and other district vehicles,regulation of school bus and district vehicle use,0,0,0,0,0,0
+304.070,Violation of section 304.050,violating school bus stop requirements,0,0,0,0,0,0
+304.075,School bus signs to be removed,misdemeanor for failure to remove school bus signs,0,0,0,0,0,0
+304.079,Use of designated disabled parking spaces,designated disabled parking use,0,0,0,0,0,0
+304.080,Handicapped persons with white cane or dog,protection of handicapped individuals with canes or dogs,0,0,0,0,0,0
+304.110,Violation of sections 304.080 to 304.110,violations related to handicapped persons,0,0,0,0,0,0
+304.120,Municipal regulations — owner or lessor not liable for violations,municipal traffic regulation liability exemption,0,0,0,0,0,0
+304.130,Regulation of vehicular traffic — notice,traffic regulation procedures,0,0,0,0,0,0
+304.151,Driver's responsibility not to obstruct traffic — written warning,driver responsibility to prevent obstruction,0,0,0,0,0,0
+304.153,Tow companies or tow lists,use of tow companies by law enforcement,0,0,0,0,0,0
+304.155,Abandoned motor vehicles on public property,removal of abandoned vehicles,0,0,0,0,0,0
+304.159,Municipality may prohibit storage of certain vehicles,municipal vehicle storage prohibitions,0,0,0,0,0,0
+304.180,Regulations as to weight — axle load,vehicle weight and axle regulations,0,0,0,0,0,0
+304.181,Buses,axle weight limits for buses,0,0,0,0,0,0
+304.184,Transportation of solid waste,weight restrictions for solid waste transport,0,0,0,0,0,0
+304.190,Height and weight regulations cities of 75,commercial zone vehicle size restrictions,0,0,0,0,0,0
+304.220,Weight limits on county roads and bridges reduced,county weight limit reduction,0,0,0,0,0,0
+304.230,Enforcement of load laws — commercial vehicle inspectors,commercial vehicle inspector load enforcement,0,0,0,0,0,0
+304.232,Municipal law enforcement officers,approval for municipal enforcement officers,0,0,0,0,0,0
+304.240,Violation of load law a misdemeanor — penalty — local log truck and local ...,violation of load law,0,0,0,0,0,0
+304.289,Timing of signals,minimum signal timing regulations,0,0,0,0,0,0
+304.301,Rules for vehicular traffic controlled by flashing signals — violation,rules for flashing signal compliance,0,0,0,0,0,0
+304.341,Turns at intersection — violation,improper turns at intersections,0,0,0,0,0,0
+304.351,Right-of-way at intersection — signs at intersections — violation,intersection right-of-way violations,0,0,0,0,0,0
+304.585,Endangerment of a highway worker defined — fine,highway worker endangerment penalties,0,0,0,0,0,0
+304.590,Travel safe zone defined — doubling of fine for violation in — signage required.,double fines for travel safe zone violations,0,0,0,0,0,0
+304.665,Riding in open bed of truck prohibited,riding in open truck bed,0,0,0,0,0,0
+304.670,Collection and maintenance of certain information regarding traffic law ...,traffic law enforcement data collection,0,0,0,0,0,0
+304.678,Distance to be maintained when overtaking a bicycle — violation,safe distance for overtaking bicycles,0,0,0,0,0,0
+304.705,Certain trucks not to drive in far left lane of certain interstate highways ...,left lane restriction for trucks,0,0,0,0,0,0
+304.725,Veterans displaying special license plates or certain military medal ...,parking privileges for veterans with special plates,0,0,0,0,0,0
+304.822,Electronic communication device,prohibition on device use while driving,0,0,0,0,0,0
+304.890,Definitions.,definitions for emergency responder endangerment,0,0,0,0,0,0
+304.892,Violations,penalties for endangerment violations,0,0,0,0,0,0
+304.900,Personal delivery devices,operation of personal delivery devices,0,0,0,0,0,0
+304.894,Offense of endangerment of an emergency responder,endangerment of emergency responder,0,0,0,0,0,0
+195.202,Possession Of Controlled Substance Except 35 Grams Or Less Of Marijuana,,1,0,0,0,0,0
+195.211,Dist/Del/Manf/Produce Or Attempt To Or Possess W/Intent To Dist/Del/Manf/Produce A Controlled Substance,,1,0,0,0,0,0
+195.223,Trafficking In Drugs In The Second Degree,,1,0,0,0,0,0
+195.212,Unlawful distribution to a minor,,1,0,0,0,0,0
+195.213,Unlawful purchase or transport with a minor,,1,0,0,0,0,0
+195.214,Distribution near schools,,1,0,0,0,0,0
+195.218,Distribution near public housing,,1,0,0,0,0,0
+195.222,Trafficking drugs first degree,,1,0,0,0,0,0
+195.223,Trafficking drugs second degree,,1,0,0,0,0,0
+195.226,Providing materials (reagents/solvents/precursors) for production,,1,0,0,0,0,0
+195.233,Unlawful use/possession of drug paraphernalia,,1,0,0,0,0,0
+195.235,Unlawful delivery/manufacture of drug paraphernalia,,1,0,0,0,0,0
+195.241,Possession of an imitation controlled substance,,1,0,0,0,0,0
+195.242,Delivery/manufacture of an imitation controlled substance,,1,0,0,0,0,0
+195.244,Advertising to promote sale of paraphernalia/imitation CS,,1,0,0,0,0,0
+195.246,Ephedrine/precursor possession and marketing restrictions,,1,0,0,0,0,0
+195.248,Ephedrine/precursor possession and marketing restrictions,,1,0,0,0,0,0
+195.252,Violations of controlled-substance registration/recordkeeping; unlawful delivery by manufacturer/distributor,,1,0,0,0,0,0
+195.254,Violations of controlled-substance registration/recordkeeping; unlawful delivery by manufacturer/distributor,,1,0,0,0,0,0
